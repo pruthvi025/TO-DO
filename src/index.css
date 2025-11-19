@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: radial-gradient(80rem 80rem at 50% 20%, rgba(59,130,246,0.10), transparent 60%),
+        radial-gradient(60rem 60rem at 80% 60%, rgba(147,197,253,0.10), transparent 70%),
+        #0b0b0c;
+}
+
+html, body, #root { height: 100%; }
+body {
+  background: var(--bg);
+  color: white;
+}
+
+.glass {
+  backdrop-filter: blur(12px) saturate(120%);
+  -webkit-backdrop-filter: blur(12px) saturate(120%);
+  background-color: rgba(17, 25, 40, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
